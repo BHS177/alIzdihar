@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ste El EZDIHAR - Construisez ce qui vous semble juste</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-logo">
+            <img src="Logo.jpg" alt="Ste EL EZDIHAR" class="loading-logo-image">
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="Logo.jpg" alt="Ste EL EZDIHAR" class="logo-image">
+            </div>
+            
+            <nav class="navigation">
+                <a href="index.html" class="nav-link active" data-fr="Accueil" data-en="Home">Accueil</a>
+                <a href="products.html" class="nav-link" data-fr="Nos Produits" data-en="Our Products">Nos Produits</a>
+                <a href="about.html" class="nav-link" data-fr="A propos de nous" data-en="About Us">A propos de nous</a>
+                <a href="contact.html" class="nav-link" data-fr="Contact" data-en="Contact">Contact</a>
+            </nav>
+            
+            <div class="language-dropdown">
+                <button class="language-btn">Languages ▼</button>
+                <div class="language-options">
+                    <button class="language-option active" data-lang="fr">Français</button>
+                    <button class="language-option" data-lang="en">English</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Section -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Left Content -->
+            <div class="left-content">
+                <h1 class="headline" data-fr="Construisez ce qui vous semble juste." data-en="Build what seems right to you.">Construisez ce qui vous semble juste.</h1>
+                <p class="body-text" data-fr=" Société El EZDIHAR donne vie à vos ambitions et les transforme en réussites durables." data-en="El EZDIHAR Company turns your ambitions into lasting success."> Société El EZDIHAR donne vie à vos ambitions et les transforme en réussites durables.</p>
+                <button class="cta-btn" data-fr="DISCUTONS →" data-en="LET'S DISCUSS →">DISCUTONS →</button>
+            </div>
+
+            <!-- Right Content with 3D House and Cards -->
+            <div class="right-content">
+                <div class="house-rendering">
+                    <!-- 3D House Structure -->
+                    <div class="house">
+                        <div class="house-base"></div>
+                        <div class="house-middle"></div>
+                        <div class="house-top"></div>
+                        <div class="house-windows">
+                            <div class="window-row-1">
+                                <div class="window"></div>
+                                <div class="window"></div>
+                                <div class="window"></div>
+                            </div>
+                            <div class="window-row-2">
+                                <div class="window"></div>
+                                <div class="window"></div>
+                                <div class="window"></div>
+                            </div>
+                        </div>
+                        <div class="house-balcony">
+                            <div class="balcony-floor"></div>
+                            <div class="balcony-railing"></div>
+                        </div>
+                        <div class="house-door"></div>
+                    </div>
+                </div>
+
+                <!-- Project Cards -->
+                <div class="project-cards">
+                    <div class="project-card latest">
+                        <div class="card-image">
+                            <img src="latest-achievement.jpg" alt="Latest Achievement" class="project-photo">
+                        </div>
+                        <div class="card-text" data-fr="Derniere realisation " data-en="Latest achievement ">Dernière réalisation</div>
+                        
+                    </div>
+                    
+                    <div class="project-card next" onclick="window.location.href='next-project.html'">
+                        <div class="card-image">
+                            <img src="next-project.jpg" alt="Next Project" class="project-photo">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-text" data-fr="Prochain projet →" data-en="Next project →">Prochain projet →</div>
+                            <div class="card-details">
+                                <div class="project-name" data-fr="Villa moderne" data-en="Modern villa">Villa moderne</div>
+                                <div class="project-location" data-fr="Belgique" data-en="Belgium">Belgium</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html> 
