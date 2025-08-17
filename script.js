@@ -185,9 +185,8 @@ function initializeTestimonialsCarousel() {
     const track = document.querySelector('.testimonials-track');
     if (!track) return;
     
-    // Clone testimonials for seamless loop
+    // Get all testimonials
     const testimonials = track.querySelectorAll('.testimonial-card');
-    const firstTestimonial = testimonials[0];
     
     // Add smooth scrolling effect
     track.style.transition = 'transform 0.5s ease';
@@ -450,15 +449,49 @@ function initializeLanguageSwitching() {
         }
         
         // Update all elements with data attributes
-        const elements = document.querySelectorAll('[data-fr][data-en]');
-        console.log(`Found ${elements.length} translatable elements`);
-        elements.forEach(element => {
-            if (lang === 'fr') {
-                element.textContent = element.getAttribute('data-fr');
-            } else {
-                element.textContent = element.getAttribute('data-en');
-            }
-        });
+                        const elements = document.querySelectorAll('[data-fr][data-en]');
+                console.log(`Found ${elements.length} translatable elements`);
+                elements.forEach(element => {
+                    if (lang === 'fr') {
+                        element.textContent = element.getAttribute('data-fr');
+                    } else {
+                        element.textContent = element.getAttribute('data-en');
+                    }
+                });
+                
+                // Special handling for testimonials to ensure they're all translated
+                const testimonialTexts = document.querySelectorAll('.testimonial-text[data-fr][data-en]');
+                const testimonialNames = document.querySelectorAll('.author-name[data-fr][data-en]');
+                const testimonialLocations = document.querySelectorAll('.author-location[data-fr][data-en]');
+                
+                console.log(`Found ${testimonialTexts.length} testimonial texts, ${testimonialNames.length} names, ${testimonialLocations.length} locations`);
+                
+                // Update testimonial texts
+                testimonialTexts.forEach(element => {
+                    if (lang === 'fr') {
+                        element.textContent = element.getAttribute('data-fr');
+                    } else {
+                        element.textContent = element.getAttribute('data-en');
+                    }
+                });
+                
+                // Update author names
+                testimonialNames.forEach(element => {
+                    if (lang === 'fr') {
+                        element.textContent = element.getAttribute('data-fr');
+                    } else {
+                        element.textContent = element.getAttribute('data-en');
+                    }
+                });
+                
+                // Update author locations
+                testimonialLocations.forEach(element => {
+                    if (lang === 'fr') {
+                        element.textContent = element.getAttribute('data-fr');
+                    } else {
+                        element.textContent = element.getAttribute('data-en');
+                    }
+                });
 
         // Update active language buttons (desktop)
         languageOptions.forEach(option => {
